@@ -1,37 +1,26 @@
-# Ecommerce Contact Page
+Hey there, I'm Irum Fatima! 👋
+About Me
+I'm a Bachelor of Science in Computer Science student at the International Islamic University, Islamabad. With a strong passion for technology and design, I'm currently working as a Creative Designer at Centrox.AI.
 
-A clean and simple static webpage designed to serve as the contact portal for a company. Users can easily reach out, send messages, and find essential company information. This project is built using HTML only.
+Skills
+Programming Languages
+My core focus is on:
 
-## Live Demo
+🔷 HTML5
+🔷 CSS
+🔷 JavaScript
 
-https://html-task-page.netlify.app/
+Design Tools
+I'm experienced in:
 
-## About the Project
+🔷 Figma
+🔷 Canva
 
-This Contact Page enables visitors to:
+Interests & Future Prospects
+🚀 Product Design 💻 Front-End Development
 
-* Fill out a contact form with personal details and messages
-* Select the type of inquiry and mark it as urgent if needed
-* Choose their preferred contact method (email or phone)
-* Check company address and office hours
+Connect with Me
+📧 Email: fatimairum098@gmail.com
+👥 LinkedIn: Irum Fatima
 
-## Key Features
-
-* Interactive form section with input fields, dropdowns, checkboxes, and radio buttons
-* Organized office hours table for clear information
-* Company address and contact details displayed prominently
-* Simple and responsive layout using only HTML
-
-## Technologies Used
-
-* **HTML** – For page structure and form elements
-
-## Contact
-
-For questions or inquiries, reach out via email:
-fatimairum098@gmail.com
-
-## Acknowledgments
-
-Thank you for checking out this project! This contact page can serve as a starting point for small businesses or personal portfolios needing a simple communication interface.
-
+I'm always open to collaborations, networking, and sharing ideas in the world of tech—let's connect! 
